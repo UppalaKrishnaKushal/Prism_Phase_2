@@ -1,0 +1,13 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit>=1.40.0
+pandas>=2.2.0
+numpy>=1.26.0
+joblib>=1.4.0
+scikit-learn>=1.6.1
+lightgbm>=4.3.0
+xgboost>=2.1.0
+catboost>=1.2.5
+shap>=0.46.0
+plotly>=5.20.0
+torch==2.14.1+cpu
+transformers>=4.44.0

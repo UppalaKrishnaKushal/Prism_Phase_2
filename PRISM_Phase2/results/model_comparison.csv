@@ -1,0 +1,22 @@
+Model,Modality,Accuracy,Macro Precision,Macro Recall,Macro F1,Weighted F1,ROC-AUC (OvR)
+LightGBM,Financial,0.9932,0.9852,0.9881,0.9866,0.9932,0.9999
+XGBoost,Financial,0.9973,0.9964,0.9946,0.9955,0.9973,1.0
+CatBoost,Financial,0.9943,0.9884,0.9891,0.9888,0.9943,0.9999
+Extra Trees,Financial,0.9314,0.8697,0.8601,0.8647,0.9308,0.9847
+MLP (Neural),Financial,0.9833,0.972,0.9566,0.964,0.9831,0.9983
+Logistic Regression,Financial,0.9181,0.9339,0.6958,0.6937,0.887,0.9924
+PRISM Ensemble,Financial,0.9962,0.9923,0.9938,0.993,0.9962,1.0
+LightGBM,Communication,0.5141,0.3392,0.3564,0.3149,0.4451,0.5656
+XGBoost,Communication,0.5176,0.3432,0.3595,0.3203,0.4518,0.565
+CatBoost,Communication,0.5201,0.3445,0.3632,0.3295,0.4629,0.5734
+Extra Trees,Communication,0.516,0.6765,0.3586,0.3185,0.4476,0.5723
+MLP (Neural),Communication,0.5324,0.3542,0.3729,0.3415,0.4786,0.5731
+Logistic Regression,Communication,0.5173,0.3445,0.3579,0.3133,0.4436,0.5831
+PRISM Ensemble,Communication,0.5163,0.3421,0.3583,0.3183,0.4493,0.5732
+LightGBM,Combined,0.9937,0.9857,0.9902,0.9879,0.9937,0.9999
+XGBoost,Combined,0.997,0.9954,0.9952,0.9953,0.997,1.0
+CatBoost,Combined,0.9956,0.9927,0.9918,0.9922,0.9956,0.9999
+Extra Trees,Combined,0.8861,0.8121,0.7268,0.7478,0.874,0.9669
+MLP (Neural),Combined,0.9262,0.8376,0.8217,0.829,0.9244,0.9823
+Logistic Regression,Combined,0.9164,0.8909,0.6913,0.686,0.8844,0.9607
+PRISM Ensemble,Combined,0.9962,0.9948,0.9921,0.9934,0.9962,1.0
